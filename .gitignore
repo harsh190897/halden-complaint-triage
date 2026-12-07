@@ -1,0 +1,9 @@
+.venv/
+.env
+.env.*
+.DS_Store
+.ipynb_checkpoints/
+halden_data_pack/
+halden_data_pack.zip
+/*.pdf
+/eval40.csv
