@@ -1,0 +1,41 @@
+complaint_id,desk,raw_answer,predicted_desk
+8582933,Debt collection,Debt collection,Debt collection
+7724473,Other lending,Other lending,Other lending
+7872885,Student loan,Student loan,Student loan
+8134541,Student loan,Student loan,Student loan
+8140998,Credit reporting,Credit reporting,Credit reporting
+8610154,Other lending,Other lending,Other lending
+8559007,Mortgage,Mortgage,Mortgage
+8635990,Student loan,Student loan,Student loan
+8379189,Bank and transfers,Bank and transfers,Bank and transfers
+8541253,Cards,Cards,Cards
+8101118,Student loan,Student loan,Student loan
+8114748,Student loan,Student loan,Student loan
+8156492,Credit reporting,Credit reporting,Credit reporting
+7744351,Bank and transfers,Cards,Cards
+8081166,Bank and transfers,Bank and transfers,Bank and transfers
+7588895,Credit reporting,Credit reporting,Credit reporting
+7989142,Debt collection,Debt collection,Debt collection
+8137686,Cards,Cards,Cards
+7678241,Other lending,Other lending,Other lending
+7903367,Credit reporting,Credit reporting,Credit reporting
+8234607,Vehicle loan,Vehicle loan,Vehicle loan
+8074970,Cards,Cards,Cards
+7980373,Mortgage,Mortgage,Mortgage
+7580818,Other lending,Credit reporting,Credit reporting
+7747725,Vehicle loan,Vehicle loan,Vehicle loan
+7934880,Mortgage,Mortgage,Mortgage
+8343064,Debt collection,Debt collection,Debt collection
+8062020,Debt collection,Debt collection,Debt collection
+7802119,Debt collection,Debt collection,Debt collection
+7851687,Cards,Cards,Cards
+8403430,Vehicle loan,Mortgage,Mortgage
+8545747,Credit reporting,Credit reporting,Credit reporting
+8207147,Bank and transfers,Bank and transfers,Bank and transfers
+7785759,Vehicle loan,Vehicle loan,Vehicle loan
+8004366,Vehicle loan,Vehicle loan,Vehicle loan
+8217995,Mortgage,Mortgage,Mortgage
+7647547,Bank and transfers,Bank and transfers,Bank and transfers
+8265323,Cards,Cards,Cards
+8403490,Other lending,Other lending,Other lending
+7980392,Mortgage,Mortgage,Mortgage

@@ -1,0 +1,4 @@
+Read the customer complaint below and choose the desk responsible for its main issue.
+Choose from: Bank and transfers, Cards, Credit reporting, Debt collection, Mortgage, Other lending, Student loan, Vehicle loan.
+Return exactly one desk name as written above. Do not include an explanation or any other text.
+Complaint: {narrative}

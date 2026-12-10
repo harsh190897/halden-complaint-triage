@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/harshsingh/Documents/FDE%20Projects/Mini%20Proj%202/mlruns/172247013798950284/8f559f3be62448d79c255d391e2b327e/artifacts
+end_time: 1796750925990
+entry_point_name: ''
+experiment_id: '172247013798950284'
+lifecycle_stage: active
+run_id: 8f559f3be62448d79c255d391e2b327e
+run_name: TF-IDF + logistic regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796750925976
+status: 3
+tags: []
+user_id: harshsingh
