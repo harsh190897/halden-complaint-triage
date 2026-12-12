@@ -18,13 +18,18 @@ and the deployment recommendation.
    python -m pip install pandas==2.3.3 scikit-learn==1.6.1 ipykernel==6.31.0 mlflow==3.1.4
    ```
 
-3. Put the original `eval40.csv` next to the notebook. If recreating it, use the
-   **same learner ID** as the original run. Replace the placeholder privately;
-   a different ID will draw a different set of complaints.
+3. Put the original `eval40.csv` next to the notebook, or regenerate it with the
+   **same eval key** used for the original C3 and C4 results. The key is text
+   chosen by the learner, not an assigned ID or an API key. The script ignores
+   case and leading or trailing whitespace; keep everything else the same.
 
    ```sh
-   python halden_data_pack/make_eval40.py halden_data_pack/eval_pool.csv 'YOUR_LEARNER_ID' eval40.csv
+   python halden_data_pack/make_eval40.py halden_data_pack/eval_pool.csv 'YOUR_EVAL_KEY' eval40.csv
    ```
+
+   For a public repo, ask the learner or TA for the original key through the
+   private course channel. For a private repo, the LMS allows the key to be
+   recorded here for the grader.
 
 ## Reproduce Without Gemini Calls
 
